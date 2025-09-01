@@ -1,0 +1,1306 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>大阪・関西万博2025 ちとうオススメ攻略ガイド - 9月29日【9パビリオン完全制覇】</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        :root {
+            /* Red-Based Expo 2025 Colors */
+            --expo-primary-red: #e63946;
+            --expo-secondary-red: #f72a3b;
+            --expo-accent-red: #ffffff;
+            --expo-white: #ffffff;
+            --expo-black: #1a1a1a;
+            --expo-blue: #009cd8;
+            --expo-gray: #f5f6fa;
+            --expo-dark-gray: #747d8c;
+            
+            /* Text Colors for Readability */
+            --text-primary: #1a1a1a;
+            --text-secondary: #57606f;
+            --text-light: #747d8c;
+            --text-white: #ffffff;
+            
+            /* Background Colors */
+            --bg-white: #ffffff;
+            --bg-light: #f5f6fa;
+            --bg-card: #ffffff;
+            
+            /* Border and Shadow */
+            --border-light: #dfe4ea;
+            --border-medium: #ced6e0;
+            --shadow-light: 0 2px 8px rgba(26, 26, 26, 0.08);
+            --shadow-medium: 0 4px 16px rgba(26, 26, 26, 0.12);
+            --shadow-heavy: 0 8px 32px rgba(26, 26, 26, 0.16);
+            
+            /* Red-Based Gradients */
+            --gradient-main: linear-gradient(315deg, #e63946, #f72a3b);
+            --gradient-header: linear-gradient(135deg, #e63946 0%, #f72a3b 100%);
+            --gradient-accent: linear-gradient(45deg, #ff4757, #ff6b9d);
+        }
+        
+        body {
+            font-family: 'Zen Kaku Gothic New', 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', Meiryo, sans-serif;
+            line-height: 1.7;
+            color: var(--text-primary);
+            background: var(--bg-light);
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        /* Header Styles */
+        .header {
+            background: var(--gradient-header);
+            color: var(--text-white);
+            border-radius: 16px;
+            padding: 40px;
+            margin-bottom: 40px;
+            text-align: center;
+            box-shadow: var(--shadow-medium);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="20" cy="20" r="2" fill="rgba(255,255,255,0.1)"/><circle cx="80" cy="40" r="1.5" fill="rgba(255,255,255,0.15)"/><circle cx="40" cy="70" r="1" fill="rgba(255,255,255,0.1)"/><circle cx="90" cy="80" r="2.5" fill="rgba(255,255,255,0.08)"/><circle cx="10" cy="90" r="1.2" fill="rgba(255,255,255,0.12)"/></svg>') repeat;
+            animation: float 20s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(180deg); }
+        }
+        
+        .header h1 {
+            font-family: 'Open Sans', sans-serif;
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            font-weight: 900;
+            margin-bottom: 16px;
+            text-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+            position: relative;
+            z-index: 1;
+        }
+        
+        .header .subtitle {
+            font-size: clamp(1rem, 2.5vw, 1.4rem);
+            font-weight: 500;
+            opacity: 0.95;
+            margin-bottom: 24px;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .date-info {
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+            border-radius: 16px;
+            padding: 20px;
+            margin: 24px auto 0;
+            max-width: 600px;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            position: relative;
+            z-index: 1;
+        }
+        
+        .date-info .date {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--expo-accent-red);
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+        }
+        
+        .venue-info {
+            font-size: 1.1rem;
+            margin-top: 12px;
+        }
+        
+        /* Schedule Styles */
+        .schedule {
+            background: var(--gradient-main);
+            color: var(--text-white);
+            border-radius: 16px;
+            padding: 40px;
+            margin-bottom: 40px;
+            box-shadow: var(--shadow-medium);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .schedule::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 1px, transparent 1px);
+            background-size: 30px 30px;
+            animation: rotate 30s linear infinite;
+        }
+        
+        @keyframes rotate {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        .schedule h2 {
+            font-family: 'Open Sans', sans-serif;
+            font-size: clamp(1.8rem, 4vw, 2.5rem);
+            font-weight: 800;
+            margin-bottom: 32px;
+            text-align: center;
+            text-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+            position: relative;
+            z-index: 1;
+        }
+        
+        .time-slot {
+            display: grid;
+            grid-template-columns: auto 1fr;
+            gap: 24px;
+            align-items: center;
+            margin: 20px 0;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            border-radius: 16px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: all 0.3s ease;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .time-slot:hover {
+            background: rgba(255, 255, 255, 0.25);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+        }
+        
+        .time {
+            font-family: 'Open Sans', sans-serif;
+            font-weight: 800;
+            font-size: 1.3rem;
+            min-width: 80px;
+            color: var(--expo-accent-red);
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+        }
+        
+        .activity {
+            font-size: 1.1rem;
+            line-height: 1.6;
+        }
+        
+        .activity strong {
+            display: block;
+            font-weight: 700;
+            margin-bottom: 4px;
+            font-size: 1.2rem;
+        }
+        
+        /* Pavilion Section */
+        .pavilion-section {
+            margin-bottom: 40px;
+        }
+        
+        .section-title {
+            font-family: 'Open Sans', sans-serif;
+            font-size: clamp(1.8rem, 4vw, 2.5rem);
+            font-weight: 800;
+            text-align: center;
+            margin-bottom: 32px;
+            background: var(--gradient-main);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            position: relative;
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: var(--gradient-main);
+            border-radius: 2px;
+        }
+        
+        .pavilion-card {
+            background: var(--bg-card);
+            border-radius: 16px;
+            margin-bottom: 40px;
+            overflow: hidden;
+            box-shadow: var(--shadow-light);
+            transition: all 0.3s ease;
+            border: 1px solid var(--border-light);
+        }
+        
+        .pavilion-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-heavy);
+        }
+        
+        .pavilion-header {
+            position: relative;
+            height: 300px;
+            overflow: hidden;
+            background: var(--gradient-main);
+        }
+        
+        .pavilion-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.4s ease;
+        }
+        
+        .pavilion-card:hover .pavilion-image {
+            transform: scale(1.05);
+        }
+        
+        .pavilion-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(to top, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0.3) 50%, rgba(0, 0, 0, 0.1) 100%);
+        }
+        
+        .zone-badge {
+            position: absolute;
+            top: 16px;
+            left: 16px;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: white;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        
+        .zone-badge.saving { background: rgba(230, 57, 70, 0.9); }
+        .zone-badge.connecting { background: rgba(247, 42, 59, 0.9); }
+        .zone-badge.empowering { background: rgba(255, 107, 157, 0.9); }
+        .zone-badge.signature { background: rgba(230, 57, 70, 0.9); }
+        .zone-badge.west-gate { background: rgba(247, 42, 59, 0.9); }
+        
+        .pavilion-title {
+            position: absolute;
+            bottom: 20px;
+            left: 20px;
+            right: 20px;
+        }
+        
+        .pavilion-title h3 {
+            font-family: 'Open Sans', sans-serif;
+            font-size: clamp(1.5rem, 3vw, 2rem);
+            font-weight: 800;
+            color: var(--text-white);
+            margin-bottom: 8px;
+            text-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+        }
+        
+        .pavilion-subtitle {
+            font-size: 1.1rem;
+            color: rgba(255, 255, 255, 0.95);
+            font-weight: 500;
+        }
+        
+        .pavilion-content {
+            padding: 32px;
+        }
+        
+        .experience-grid {
+            display: grid;
+            gap: 16px;
+            margin-bottom: 24px;
+        }
+        
+        .experience-item {
+            background: var(--bg-light);
+            padding: 16px 20px;
+            border-radius: 8px;
+            border-left: 4px solid var(--expo-primary-red);
+            transition: all 0.3s ease;
+            position: relative;
+            color: var(--text-primary);
+        }
+        
+        .experience-item:hover {
+            transform: translateX(4px);
+            box-shadow: var(--shadow-light);
+        }
+        
+        .experience-item::before {
+            content: '✨';
+            position: absolute;
+            right: 16px;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 1.2rem;
+            opacity: 0.6;
+        }
+        
+        .pavilion-meta {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 16px;
+            margin: 24px 0;
+            padding: 20px;
+            background: var(--bg-light);
+            border-radius: 8px;
+            border: 1px solid var(--border-light);
+        }
+        
+        .meta-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .meta-item .icon {
+            font-size: 1.2rem;
+        }
+        
+        .meta-item .label {
+            font-weight: 600;
+            color: var(--text-secondary);
+        }
+        
+        .meta-item .value {
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+        
+        .cultural-info {
+            background: var(--bg-light);
+            padding: 24px;
+            border-radius: 8px;
+            border: 1px solid var(--border-medium);
+            margin-top: 24px;
+        }
+        
+        .cultural-info h4 {
+            font-family: 'Open Sans', sans-serif;
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: var(--expo-primary-red);
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .cultural-info p {
+            color: var(--text-primary);
+            line-height: 1.7;
+        }
+        
+        /* Highlight Boxes */
+        .highlight-section {
+            margin: 40px 0;
+        }
+        
+        .highlight-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 24px;
+        }
+        
+        .highlight-box {
+            background: var(--bg-card);
+            border-radius: 12px;
+            padding: 28px;
+            box-shadow: var(--shadow-light);
+            border: 1px solid var(--border-light);
+            transition: all 0.3s ease;
+        }
+        
+        .highlight-box:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-medium);
+        }
+        
+        .highlight-box h3 {
+            font-family: 'Open Sans', sans-serif;
+            font-size: 1.4rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: var(--expo-primary-red);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        
+        .highlight-box p {
+            margin-bottom: 12px;
+            padding-left: 20px;
+            position: relative;
+        }
+        
+        .highlight-box p::before {
+            content: '•';
+            position: absolute;
+            left: 0;
+            color: var(--expo-secondary-red);
+            font-weight: bold;
+        }
+        
+        .highlight-box p strong {
+            color: var(--expo-primary-red);
+            font-weight: 600;
+        }
+        
+        /* Tips Section */
+        .tips {
+            background: var(--bg-card);
+            border: 2px solid var(--expo-secondary-red);
+            border-radius: 12px;
+            padding: 32px;
+            margin: 32px 0;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .tips::before {
+            content: '💡';
+            position: absolute;
+            top: -10px;
+            right: -10px;
+            font-size: 4rem;
+            opacity: 0.1;
+            transform: rotate(15deg);
+        }
+        
+        .tips h3 {
+            font-family: 'Open Sans', sans-serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--expo-primary-red);
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        
+        .tip-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 16px;
+        }
+        
+        .tip-item {
+            background: var(--bg-light);
+            padding: 16px;
+            border-radius: 8px;
+            border-left: 4px solid var(--expo-primary-red);
+            transition: all 0.3s ease;
+            color: var(--text-primary);
+        }
+        
+        .tip-item:hover {
+            background: var(--bg-card);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-light);
+        }
+        
+        .tip-item::before {
+            content: '💡';
+            margin-right: 8px;
+        }
+        
+        /* Footer */
+        .footer {
+            background: var(--gradient-main);
+            color: var(--text-white);
+            border-radius: 16px;
+            padding: 40px;
+            text-align: center;
+            margin-top: 60px;
+            box-shadow: var(--shadow-medium);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><path d="M50 10 L60 35 L85 35 L67 50 L75 75 L50 60 L25 75 L33 50 L15 35 L40 35 Z" fill="rgba(255,255,255,0.05)"/></svg>') repeat;
+            background-size: 40px 40px;
+            animation: starMove 25s linear infinite;
+        }
+        
+        @keyframes starMove {
+            0% { transform: translateX(0) translateY(0); }
+            100% { transform: translateX(-40px) translateY(-40px); }
+        }
+        
+        .footer p {
+            font-size: 1.2rem;
+            margin-bottom: 16px;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .footer .main-message {
+            font-family: 'Open Sans', sans-serif;
+            font-size: 1.5rem;
+            font-weight: 800;
+            margin-bottom: 24px;
+            text-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .container { padding: 16px; }
+            .header, .schedule, .footer { padding: 24px; }
+            .pavilion-content { padding: 24px; }
+            .time-slot {
+                grid-template-columns: 1fr;
+                gap: 12px;
+            }
+            .time {
+                min-width: auto;
+                font-size: 1.1rem;
+            }
+            .highlight-grid {
+                grid-template-columns: 1fr;
+            }
+            .tip-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        /* Loading Animation */
+        @keyframes shimmer {
+            0% { background-position: -1000px 0; }
+            100% { background-position: 1000px 0; }
+        }
+        
+        .loading-placeholder {
+            background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+            background-size: 1000px 100%;
+            animation: shimmer 2s infinite linear;
+        }
+        
+        /* Accessibility */
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
+        
+        /* Print Styles */
+        @media print {
+            .header::before,
+            .schedule::before,
+            .footer::before {
+                display: none;
+            }
+            .pavilion-card {
+                break-inside: avoid;
+                page-break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1> 大阪・関西万博2025</h1>
+            <div class="subtitle">ちとうのオススメプランまとめてみました！</div>
+            <div class="date-info">
+                <div class="date">📅 2025年9月29日（月）11:00-18:00</div>
+                <div class="venue-info">
+                    <strong>📍 会場：</strong>大阪府大阪市此花区夢洲2丁目1-1<br>
+                    <strong>🚇 アクセス：</strong>大阪メトロ中央線「夢洲駅」徒歩すぐ
+                </div>
+            </div>
+        </header>
+
+        <section class="schedule">
+            <h2>⏰ 完全攻略スケジュール（9パビリオン・7時間）</h2>
+            
+            <div class="time-slot">
+                <div class="time">11:00</div>
+                <div class="activity">
+                    <strong>🚪 入場・西ゲート利用</strong>
+                    パソナ館に最も近く、混雑を避けて効率的なスタート
+                </div>
+            </div>
+            
+            <div class="time-slot">
+                <div class="time">11:15</div>
+                <div class="activity">
+                    <strong>① PASONA NATUREVERSE</strong>
+                    世界初iPS心臓展示・ネオアトム誕生物語（40-60分）
+                </div>
+            </div>
+            
+            <div class="time-slot">
+                <div class="time">12:15</div>
+                <div class="activity">
+                    <strong>② NULL2（ヌルヌル）</strong>
+                    落合陽一プロデュース・無限反射空間体験（30分）
+                </div>
+            </div>
+            
+            <div class="time-slot">
+                <div class="time">12:45</div>
+                <div class="activity">
+                    <strong>③ ドイツパビリオン</strong>
+                    循環経済展示＋レストラン昼食（90分）
+                </div>
+            </div>
+            
+            <div class="time-slot">
+                <div class="time">14:15</div>
+                <div class="activity">
+                    <strong>④ 中国パビリオン</strong>
+                    月の裏側の砂・甲骨文字・二十四節気映像（45分）
+                </div>
+            </div>
+            
+            <div class="time-slot">
+                <div class="time">15:00</div>
+                <div class="activity">
+                    <strong>⑤ フランスパビリオン</strong>
+                    LVMH・ルイヴィトン85個トランク展示（45分）
+                </div>
+            </div>
+            
+            <div class="time-slot">
+                <div class="time">15:45</div>
+                <div class="activity">
+                    <strong>⑥ タイパビリオン</strong>
+                    タイマッサージ体験・本場グルメ（45分）
+                </div>
+            </div>
+            
+            <div class="time-slot">
+                <div class="time">16:30</div>
+                <div class="activity">
+                    <strong>⑦ アメリカパビリオン</strong>
+                    月の石・宇宙技術・文化パフォーマンス（45分）
+                </div>
+            </div>
+            
+            <div class="time-slot">
+                <div class="time">17:15</div>
+                <div class="activity">
+                    <strong>⑧ コモンズ館</strong>
+                    世界一周・スタンプ収集（30分）
+                </div>
+            </div>
+            
+            <div class="time-slot">
+                <div class="time">17:45</div>
+                <div class="activity">
+                    <strong>⑨ イタリアパビリオン（フィナーレ）</strong>
+                    カラヴァッジョ・ファルネーゼのアトラス鑑賞（15分）
+                </div>
+            </div>
+            
+            <div class="time-slot">
+                <div class="time">18:00</div>
+                <div class="activity">
+                    <strong>🎯 退場</strong>
+                    お土産購入・記念撮影
+                </div>
+            </div>
+        </section>
+
+        <section class="pavilion-section">
+            <h2 class="section-title">🏛️ 9つの必見パビリオン完全ガイド</h2>
+            
+            <!-- PASONA NATUREVERSE -->
+            <div class="pavilion-card">
+                <div class="pavilion-header">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 300'%3E%3Cdefs%3E%3ClinearGradient id='grad1' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%23ff6b9d'/%3E%3Cstop offset='50%25' stop-color='%23c44569'/%3E%3Cstop offset='100%25' stop-color='%2340407a'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='300' fill='url(%23grad1)'/%3E%3Ccircle cx='400' cy='150' r='80' fill='rgba(255,255,255,0.2)'/%3E%3Cpath d='M320 150 Q400 100 480 150 Q400 200 320 150' fill='rgba(255,255,255,0.15)'/%3E%3Ctext x='400' y='160' text-anchor='middle' fill='white' font-size='24' font-weight='bold'%3EPASONA NATUREVERSE%3C/text%3E%3Ctext x='400' y='190' text-anchor='middle' fill='rgba(255,255,255,0.9)' font-size='16'%3EiPS心臓×ネオアトム%3C/text%3E%3C/svg%3E" alt="PASONA NATUREVERSE" class="pavilion-image">
+                    <div class="pavilion-overlay"></div>
+                    <div class="zone-badge west-gate">西ゲート近く</div>
+                    <div class="pavilion-title">
+                        <h3>🔬 PASONA NATUREVERSE</h3>
+                        <div class="pavilion-subtitle">いのち、ありがとう。</div>
+                    </div>
+                </div>
+                <div class="pavilion-content">
+                    <div class="pavilion-meta">
+                        <div class="meta-item">
+                            <span class="icon">🎫</span>
+                            <span class="label">予約：</span>
+                            <span class="value">事前予約推奨</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="icon">⏱️</span>
+                            <span class="label">所要時間：</span>
+                            <span class="value">40-60分</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="icon">👥</span>
+                            <span class="label">混雑度：</span>
+                            <span class="value">中程度</span>
+                        </div>
+                    </div>
+                    
+                    <div class="experience-grid">
+                        <div class="experience-item">
+                            <strong>🎬 ネオアトム誕生ストーリー</strong><br>
+                            22世紀で発見されたアトムにブラック・ジャックがiPS心臓を移植してネオアトムが誕生する完全オリジナル3Dアニメーション
+                        </div>
+                        <div class="experience-item">
+                            <strong>🔬 世界初！iPS心臓動態展示</strong><br>
+                            培養液中で実際に拍動するiPS心臓（直径3cm）の世界初動態展示を間近で観察
+                        </div>
+                        <div class="experience-item">
+                            <strong>🌀 アンモナイト型建築体験</strong><br>
+                            アンモナイト型建築の「からだ」「こころ・きずな」「いのちの歴史」3ゾーン体験
+                        </div>
+                    </div>
+                    
+                    <div class="cultural-info">
+                        <h4>🧠 知っておくと楽しめる医療技術</h4>
+                        <p>iPS細胞（人工多能性幹細胞）は2012年ノーベル生理学・医学賞を受賞した山中伸弥教授の発明で、あらゆる細胞に変化できる万能細胞です。心臓病治療の革命的技術として期待され、パソナ館では大阪大学名誉教授の澤芳樹氏が監修した最先端の再生医療技術を体感できます。</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- NULL2 -->
+            <div class="pavilion-card">
+                <div class="pavilion-header">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 300'%3E%3Cdefs%3E%3ClinearGradient id='grad2' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%238a2be2'/%3E%3Cstop offset='50%25' stop-color='%234b0082'/%3E%3Cstop offset='100%25' stop-color='%23191970'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='300' fill='url(%23grad2)'/%3E%3Ccircle cx='200' cy='100' r='30' fill='rgba(255,255,255,0.1)' opacity='0.8'/%3E%3Ccircle cx='600' cy='200' r='40' fill='rgba(255,255,255,0.05)' opacity='0.6'/%3E%3Ccircle cx='400' cy='150' r='60' fill='rgba(255,255,255,0.08)' opacity='0.7'/%3E%3Ctext x='400' y='160' text-anchor='middle' fill='white' font-size='28' font-weight='bold'%3ENULL2 (ヌルヌル)%3C/text%3E%3Ctext x='400' y='190' text-anchor='middle' fill='rgba(255,255,255,0.9)' font-size='16'%3E無限反射×落合陽一%3C/text%3E%3C/svg%3E" alt="NULL2" class="pavilion-image">
+                    <div class="pavilion-overlay"></div>
+                    <div class="zone-badge signature">シグネチャー</div>
+                    <div class="pavilion-title">
+                        <h3>✨ NULL2（ヌルヌル）</h3>
+                        <div class="pavilion-subtitle">いのちを磨く</div>
+                    </div>
+                </div>
+                <div class="pavilion-content">
+                    <div class="pavilion-meta">
+                        <div class="meta-item">
+                            <span class="icon">🎫</span>
+                            <span class="label">予約：</span>
+                            <span class="value">必要</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="icon">⏱️</span>
+                            <span class="label">所要時間：</span>
+                            <span class="value">30分</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="icon">👥</span>
+                            <span class="label">混雑度：</span>
+                            <span class="value">高</span>
+                        </div>
+                    </div>
+                    
+                    <div class="experience-grid">
+                        <div class="experience-item">
+                            <strong>🪞 Mirrored Body® 体験</strong><br>
+                            来場者の身体をスキャンしてデジタル化、自律的に動く「分身」との対話体験
+                        </div>
+                        <div class="experience-item">
+                            <strong>♾️ 無限反射空間</strong><br>
+                            天井と床の鏡面LEDによる無限に広がる反射世界での時空間認識体験
+                        </div>
+                        <div class="experience-item">
+                            <strong>🎋 デジタル茶室</strong><br>
+                            落合陽一の代表作品展示と伝統×革新融合の新しい茶の湯体験
+                        </div>
+                    </div>
+                    
+                    <div class="cultural-info">
+                        <h4>🎨 知っておくと楽しめる日本のメディアアート</h4>
+                        <p>メディアアーティスト落合陽一は「デジタルネイチャー」を提唱し、デジタルとアナログの境界を溶かす作品で国際的に評価。伝統的な茶道とデジタル技術を融合させた新しい体験を創造しています。注意：靴を脱ぐ必要あり、ズボン推奨、真っ暗・強い光・大音響演出があります。</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ドイツパビリオン -->
+            <div class="pavilion-card">
+                <div class="pavilion-header">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 300'%3E%3Cdefs%3E%3ClinearGradient id='grad3' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%234ecdc4'/%3E%3Cstop offset='50%25' stop-color='%2344a08d'/%3E%3Cstop offset='100%25' stop-color='%23096c5d'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='300' fill='url(%23grad3)'/%3E%3Ccircle cx='150' cy='150' r='40' fill='none' stroke='rgba(255,255,255,0.3)' stroke-width='3'/%3E%3Ccircle cx='250' cy='150' r='40' fill='none' stroke='rgba(255,255,255,0.3)' stroke-width='3'/%3E%3Ccircle cx='350' cy='150' r='40' fill='none' stroke='rgba(255,255,255,0.3)' stroke-width='3'/%3E%3Ccircle cx='450' cy='150' r='40' fill='none' stroke='rgba(255,255,255,0.3)' stroke-width='3'/%3E%3Ccircle cx='550' cy='150' r='40' fill='none' stroke='rgba(255,255,255,0.3)' stroke-width='3'/%3E%3Ccircle cx='650' cy='150' r='40' fill='none' stroke='rgba(255,255,255,0.3)' stroke-width='3'/%3E%3Ctext x='400' y='220' text-anchor='middle' fill='white' font-size='24' font-weight='bold'%3Eわ！ドイツ%3C/text%3E%3Ctext x='400' y='250' text-anchor='middle' fill='rgba(255,255,255,0.9)' font-size='16'%3E7つのサークル×循環経済%3C/text%3E%3C/svg%3E" alt="ドイツパビリオン" class="pavilion-image">
+                    <div class="pavilion-overlay"></div>
+                    <div class="zone-badge connecting">コネクティング</div>
+                    <div class="pavilion-title">
+                        <h3>🔄 ドイツパビリオン「わ！ドイツ」</h3>
+                        <div class="pavilion-subtitle">循環経済の未来</div>
+                    </div>
+                </div>
+                <div class="pavilion-content">
+                    <div class="pavilion-meta">
+                        <div class="meta-item">
+                            <span class="icon">🎫</span>
+                            <span class="label">予約：</span>
+                            <span class="value">不要（フリーフロー）</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="icon">⏱️</span>
+                            <span class="label">所要時間：</span>
+                            <span class="value">90分</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="icon">👥</span>
+                            <span class="label">混雑度：</span>
+                            <span class="value">中程度</span>
+                        </div>
+                    </div>
+                    
+                    <div class="experience-grid">
+                        <div class="experience-item">
+                            <strong>🤖 マスコット「サーキュラー」ガイド</strong><br>
+                            手のひらサイズのマスコット「サーキュラー」が多言語音声ガイドと位置認識で展示案内
+                        </div>
+                        <div class="experience-item">
+                            <strong>🧠 AI生成未来都市ビジョン</strong><br>
+                            10の大テーマから関心ある2つを選ぶとAIが個人専用未来都市ビジョン映像を生成
+                        </div>
+                        <div class="experience-item">
+                            <strong>🍺 レストラン「Oishii! Germany」</strong><br>
+                            屋上レストランで地産地消ドイツ料理とビールを楽しみながら循環経済を学習
+                        </div>
+                    </div>
+                    
+                    <div class="cultural-info">
+                        <h4>♻️ 知っておくと楽しめるドイツの環境先進性</h4>
+                        <p>ドイツは1970年代の森林破壊をきっかけに環境意識が覚醒。現在リサイクル率65%超（日本19%）を実現。ペットボトルのデポジット制度など循環経済のパイオニア国家です。7つのサークル状木造建築自体が循環型建築の見本となっており、建材も万博後に再利用される予定です。</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 中国パビリオン -->
+            <div class="pavilion-card">
+                <div class="pavilion-header">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 300'%3E%3Cdefs%3E%3ClinearGradient id='grad4' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%23ff6b6b'/%3E%3Cstop offset='50%25' stop-color='%23ee5a24'/%3E%3Cstop offset='100%25' stop-color='%23d63031'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='300' fill='url(%23grad4)'/%3E%3Cpath d='M50 50 L150 50 L150 250 L50 250 L55 245 L55 55 Z' fill='rgba(255,255,255,0.1)' stroke='rgba(255,255,255,0.3)' stroke-width='2'/%3E%3Cpath d='M200 50 L300 50 L300 250 L200 250 L205 245 L205 55 Z' fill='rgba(255,255,255,0.1)' stroke='rgba(255,255,255,0.3)' stroke-width='2'/%3E%3Cpath d='M350 50 L450 50 L450 250 L350 250 L355 245 L355 55 Z' fill='rgba(255,255,255,0.1)' stroke='rgba(255,255,255,0.3)' stroke-width='2'/%3E%3Ccircle cx='600' cy='80' r='30' fill='rgba(255,255,255,0.2)'/%3E%3Ctext x='400' y='160' text-anchor='middle' fill='white' font-size='28' font-weight='bold'%3E中国パビリオン%3C/text%3E%3Ctext x='400' y='190' text-anchor='middle' fill='rgba(255,255,255,0.9)' font-size='16'%3E竹簡×月の砂×古代文明%3C/text%3E%3C/svg%3E" alt="中国パビリオン" class="pavilion-image">
+                    <div class="pavilion-overlay"></div>
+                    <div class="zone-badge connecting">大屋根リング内</div>
+                    <div class="pavilion-title">
+                        <h3>🏺 中国パビリオン</h3>
+                        <div class="pavilion-subtitle">古代文明から宇宙開発へ</div>
+                    </div>
+                </div>
+                <div class="pavilion-content">
+                    <div class="pavilion-meta">
+                        <div class="meta-item">
+                            <span class="icon">🎫</span>
+                            <span class="label">予約：</span>
+                            <span class="value">不要（自由入場）</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="icon">⏱️</span>
+                            <span class="label">所要時間：</span>
+                            <span class="value">45分</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="icon">👥</span>
+                            <span class="label">混雑度：</span>
+                            <span class="value">中程度</span>
+                        </div>
+                    </div>
+                    
+                    <div class="experience-grid">
+                        <div class="experience-item">
+                            <strong>🌙 人類史上初「月の裏側の砂」展示</strong><br>
+                            月の表側・裏側の砂の比較展示（世界初公開）で中国宇宙開発「嫦娥計画」の成果を体感
+                        </div>
+                        <div class="experience-item">
+                            <strong>📜 殷・夏王朝の甲骨文字展示</strong><br>
+                            甲骨文字（紀元前1600年頃）は漢字の最古形態でユネスコ世界記録遺産登録の貴重な展示
+                        </div>
+                        <div class="experience-item">
+                            <strong>🍂 二十四節気の美しい映像演出</strong><br>
+                            戦国時代創案（2016年ユネスコ無形文化遺産）の季節区分を映像で体感する癒しの空間
+                        </div>
+                        <div class="experience-item">
+                            <strong>🎋 119の漢詩が刻まれた竹簡建築</strong><br>
+                            海外パビリオン最大級、竹簡をモチーフとした外壁に刻まれた漢詩群の圧倒的建築美
+                        </div>
+                    </div>
+                    
+                    <div class="cultural-info">
+                        <h4>🈂️ 知っておくと楽しめる中国古代文明</h4>
+                        <p>甲骨文字（紀元前1600年頃）は漢字の最古形態でユネスコ世界記録遺産。二十四節気（戦国時代創案）は2016年ユネスコ無形文化遺産登録。中国の宇宙開発「嫦娥計画」で月面探査をリードしており、古代文明から最新宇宙技術まで5000年の歴史を一度に体験できます。</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- フランスパビリオン -->
+            <div class="pavilion-card">
+                <div class="pavilion-header">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 300'%3E%3Cdefs%3E%3ClinearGradient id='grad5' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%233742fa'/%3E%3Cstop offset='30%25' stop-color='%23ffffff'/%3E%3Cstop offset='60%25' stop-color='%23ffffff'/%3E%3Cstop offset='100%25' stop-color='%23e55039'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='300' fill='url(%23grad5)'/%3E%3Crect x='100' y='80' width='120' height='80' fill='rgba(139,69,19,0.3)' stroke='rgba(139,69,19,0.6)' stroke-width='2' rx='5'/%3E%3Crect x='240' y='80' width='120' height='80' fill='rgba(139,69,19,0.3)' stroke='rgba(139,69,19,0.6)' stroke-width='2' rx='5'/%3E%3Crect x='380' y='80' width='120' height='80' fill='rgba(139,69,19,0.3)' stroke='rgba(139,69,19,0.6)' stroke-width='2' rx='5'/%3E%3Crect x='520' y='80' width='120' height='80' fill='rgba(139,69,19,0.3)' stroke='rgba(139,69,19,0.6)' stroke-width='2' rx='5'/%3E%3Ctext x='400' y='200' text-anchor='middle' fill='%233742fa' font-size='28' font-weight='bold'%3EフランスPavilion%3C/text%3E%3Ctext x='400' y='230' text-anchor='middle' fill='%23e55039' font-size='16' font-weight='bold'%3ELVMH×85個トランク%3C/text%3E%3C/svg%3E" alt="フランスパビリオン" class="pavilion-image">
+                    <div class="pavilion-overlay"></div>
+                    <div class="zone-badge empowering">エンパワーリング</div>
+                    <div class="pavilion-title">
+                        <h3>🇫🇷 フランスパビリオン「愛の讃歌」</h3>
+                        <div class="pavilion-subtitle">LVMH×職人魂×アート</div>
+                    </div>
+                </div>
+                <div class="pavilion-content">
+                    <div class="pavilion-meta">
+                        <div class="meta-item">
+                            <span class="icon">🎫</span>
+                            <span class="label">予約：</span>
+                            <span class="value">不要（自由入場）</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="icon">⏱️</span>
+                            <span class="label">所要時間：</span>
+                            <span class="value">45分</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="icon">👥</span>
+                            <span class="label">混雑度：</span>
+                            <span class="value">高</span>
+                        </div>
+                    </div>
+                    
+                    <div class="experience-grid">
+                        <div class="experience-item">
+                            <strong>👜 ルイ・ヴィトン×重松象平コラボ</strong><br>
+                            85個のトランクによる職人技の世界と建築家・重松象平とのコラボレーション空間
+                        </div>
+                        <div class="experience-item">
+                            <strong>🎭 本物のロダン作品＋ジブリコラボ</strong><br>
+                            フランスから運ばれた本物のロダン作品とジブリ「もののけ姫」コラボタペストリー展示
+                        </div>
+                        <div class="experience-item">
+                            <strong>💎 LVMH期間限定展示</strong><br>
+                            ディオール・セリーヌ・ショーメの期間限定特別展示でラグジュアリーブランドの美学を体感
+                        </div>
+                        <div class="experience-item">
+                            <strong>💓 心臓の鼓動サウンドトラック</strong><br>
+                            心臓の鼓動をテーマにしたエレクトロリミックス音楽が館内に響く革新的音響体験
+                        </div>
+                    </div>
+                    
+                    <div class="cultural-info">
+                        <h4>🎨 知っておくと楽しめるフランスの職人文化</h4>
+                        <p>ルイ・ヴィトン創業者は14歳で家を出た木箱職人。1854年「旅行に最適なトランク」で革命を起こしモノグラムは日本の市松模様から着想。LVMH は伝統工芸とアートの融合でラグジュアリーブランドの頂点に君臨。フランスの「サヴォワール・フェール（匠の技）」精神を体現しています。</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- タイパビリオン -->
+            <div class="pavilion-card">
+                <div class="pavilion-header">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 300'%3E%3Cdefs%3E%3ClinearGradient id='grad6' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%23ff9a9e'/%3E%3Cstop offset='50%25' stop-color='%23fecfef'/%3E%3Cstop offset='100%25' stop-color='%23fecfef'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='300' fill='url(%23grad6)'/%3E%3Cpath d='M200 100 Q250 50 300 100 L320 120 Q270 170 220 120 Z' fill='rgba(255,165,0,0.3)'/%3E%3Cpath d='M500 80 Q550 30 600 80 L620 100 Q570 150 520 100 Z' fill='rgba(255,165,0,0.3)'/%3E%3Ccircle cx='400' cy='60' r='25' fill='rgba(255,215,0,0.4)'/%3E%3Cpath d='M300 200 Q400 150 500 200 Q450 250 350 250 Q300 225 300 200' fill='rgba(255,165,0,0.2)'/%3E%3Ctext x='400' y='160' text-anchor='middle' fill='%23e55039' font-size='28' font-weight='bold'%3EタイPavilion%3C/text%3E%3Ctext x='400' y='190' text-anchor='middle' fill='%23ff6b6b' font-size='16'%3E微笑みの国×おもてなし%3C/text%3E%3C/svg%3E" alt="タイパビリオン" class="pavilion-image">
+                    <div class="pavilion-overlay"></div>
+                    <div class="zone-badge connecting">コネクティング</div>
+                    <div class="pavilion-title">
+                        <h3>🇹🇭 タイパビリオン「VIMANA THAI」</h3>
+                        <div class="pavilion-subtitle">微笑みの国のおもてなし</div>
+                    </div>
+                </div>
+                <div class="pavilion-content">
+                    <div class="pavilion-meta">
+                        <div class="meta-item">
+                            <span class="icon">🎫</span>
+                            <span class="label">予約：</span>
+                            <span class="value">不要（9-10時のみ当日予約不可）</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="icon">⏱️</span>
+                            <span class="label">所要時間：</span>
+                            <span class="value">45分</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="icon">👥</span>
+                            <span class="label">混雑度：</span>
+                            <span class="value">中程度</span>
+                        </div>
+                    </div>
+                    
+                    <div class="experience-grid">
+                        <div class="experience-item">
+                            <strong>💆‍♀️ 無料タイマッサージ体験</strong><br>
+                            10分間の本格タイマッサージ無料体験（大人気のため早めの時間帯を狙うのがコツ）
+                        </div>
+                        <div class="experience-item">
+                            <strong>🥊 ムエタイ・タイ式ヨガ体験</strong><br>
+                            13世紀から続く国技ムエタイのミット打ち体験と伝統舞踊・タイ式ヨガワークショップ
+                        </div>
+                        <div class="experience-item">
+                            <strong>🍜 週替わり本格タイ料理</strong><br>
+                            本場のタイ料理（トムヤムクンが大人気）で微笑みの国の味覚を堪能
+                        </div>
+                        <div class="experience-item">
+                            <strong>🏛️ 45度角度の錯視寺院建築</strong><br>
+                            鏡を使った錯視建築（45度角度で完全な寺院に見える）で「サーラータイ」建築美を体験
+                        </div>
+                    </div>
+                    
+                    <div class="cultural-info">
+                        <h4>🙏 知っておくと楽しめるタイ文化</h4>
+                        <p>タイは東南アジア唯一の非植民地国家で13世紀スコータイ王朝から独自文化を発展。国民9割が敬虔な仏教徒で毎日8時・18時の国歌で王室への敬意表示。ムエタイは13世紀から続く国技で「立ち技世界最強」と称されます。「微笑みの国」の由来は訪問者が感じるタイ人の自然な笑顔とホスピタリティです。</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- アメリカパビリオン -->
+            <div class="pavilion-card">
+                <div class="pavilion-header">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 300'%3E%3Cdefs%3E%3ClinearGradient id='grad7' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%23002868'/%3E%3Cstop offset='50%25' stop-color='%23bf0a30'/%3E%3Cstop offset='100%25' stop-color='%23002868'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='300' fill='url(%23grad7)'/%3E%3Cpolygon points='150,50 200,80 150,110 100,80' fill='rgba(255,255,255,0.8)'/%3E%3Cpolygon points='250,50 300,80 250,110 200,80' fill='rgba(255,255,255,0.8)'/%3E%3Ccircle cx='500' cy='80' r='40' fill='rgba(255,255,255,0.3)' stroke='rgba(255,255,255,0.8)' stroke-width='3'/%3E%3Cpath d='M600 60 L650 80 L600 100 L600 60' fill='rgba(255,255,255,0.6)'/%3E%3Ctext x='400' y='180' text-anchor='middle' fill='white' font-size='28' font-weight='bold'%3EUSAパビリオン%3C/text%3E%3Ctext x='400' y='210' text-anchor='middle' fill='rgba(255,255,255,0.9)' font-size='16'%3E月の石×宇宙技術×多様性%3C/text%3E%3C/svg%3E" alt="アメリカパビリオン" class="pavilion-image">
+                    <div class="pavilion-overlay"></div>
+                    <div class="zone-badge empowering">エンパワーリング東側</div>
+                    <div class="pavilion-title">
+                        <h3>🇺🇸 アメリカパビリオン</h3>
+                        <div class="pavilion-subtitle">共に創出できることを想像しよう</div>
+                    </div>
+                </div>
+                <div class="pavilion-content">
+                    <div class="pavilion-meta">
+                        <div class="meta-item">
+                            <span class="icon">🎫</span>
+                            <span class="label">予約：</span>
+                            <span class="value">要確認</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="icon">⏱️</span>
+                            <span class="label">所要時間：</span>
+                            <span class="value">45分</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="icon">👥</span>
+                            <span class="label">混雑度：</span>
+                            <span class="value">高</span>
+                        </div>
+                    </div>
+                    
+                    <div class="experience-grid">
+                        <div class="experience-item">
+                            <strong>🌙 1972年採取の「月の石」展示</strong><br>
+                            1970年大阪万博とは別の石！1972年採取の月の石展示でアメリカ宇宙開発の偉業を実感
+                        </div>
+                        <div class="experience-item">
+                            <strong>🚀 宇宙をテーマにした没入型展示</strong><br>
+                            5つの没入型展示エリアで宇宙探査・ナノテク・医療・農業技術の最先端アメリカ技術を体感
+                        </div>
+                        <div class="experience-item">
+                            <strong>🎵 全米アーティストパフォーマンス</strong><br>
+                            全米から集まったミュージシャン・アーティスト・ダンサーによる文化パフォーマンス
+                        </div>
+                        <div class="experience-item">
+                            <strong>🎆 7月4日独立記念日特別セレモニー</strong><br>
+                            アメリカ最重要祝日の独立記念日（7月4日）には特別セレモニーでアメリカ文化を堪能
+                        </div>
+                    </div>
+                    
+                    <div class="cultural-info">
+                        <h4>🌟 知っておくと楽しめるアメリカの宇宙開発</h4>
+                        <p>NASA設立はスプートニクショックがきっかけ。ケネディ大統領の「60年代に月面着陸」宣言でアポロ計画開始。世界最大の宇宙開発予算で宇宙技術から生まれた日用品は数千種類。7月4日独立記念日（1776年）はアメリカ最重要祝日で、移民国家として50万人超を受け入れ多様性を国力の源泉としています。</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- コモンズ館 -->
+            <div class="pavilion-card">
+                <div class="pavilion-header">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 300'%3E%3Cdefs%3E%3ClinearGradient id='grad8' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%2300b894'/%3E%3Cstop offset='33%25' stop-color='%2300cec9'/%3E%3Cstop offset='66%25' stop-color='%236c5ce7'/%3E%3Cstop offset='100%25' stop-color='%23a29bfe'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='300' fill='url(%23grad8)'/%3E%3Ccircle cx='150' cy='100' r='15' fill='rgba(255,255,255,0.8)'/%3E%3Ccircle cx='250' cy='80' r='12' fill='rgba(255,255,255,0.6)'/%3E%3Ccircle cx='350' cy='120' r='18' fill='rgba(255,255,255,0.7)'/%3E%3Ccircle cx='450' cy='90' r='10' fill='rgba(255,255,255,0.5)'/%3E%3Ccircle cx='550' cy='110' r='14' fill='rgba(255,255,255,0.9)'/%3E%3Ccircle cx='650' cy='70' r='16' fill='rgba(255,255,255,0.4)'/%3E%3Ctext x='400' y='180' text-anchor='middle' fill='white' font-size='28' font-weight='bold'%3Eコモンズ館%3C/text%3E%3Ctext x='400' y='210' text-anchor='middle' fill='rgba(255,255,255,0.9)' font-size='16'%3E世界一周×スタンプラリー%3C/text%3E%3C/svg%3E" alt="コモンズ館" class="pavilion-image">
+                    <div class="pavilion-overlay"></div>
+                    <div class="zone-badge saving">セービング</div>
+                    <div class="pavilion-title">
+                        <h3>🌍 コモンズ館</h3>
+                        <div class="pavilion-subtitle">一日で世界一周！</div>
+                    </div>
+                </div>
+                <div class="pavilion-content">
+                    <div class="pavilion-meta">
+                        <div class="meta-item">
+                            <span class="icon">🎫</span>
+                            <span class="label">予約：</span>
+                            <span class="value">不要（自由入場）</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="icon">⏱️</span>
+                            <span class="label">所要時間：</span>
+                            <span class="value">30分</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="icon">👥</span>
+                            <span class="label">混雑度：</span>
+                            <span class="value">低</span>
+                        </div>
+                    </div>
+                    
+                    <div class="experience-grid">
+                        <div class="experience-item">
+                            <strong>🗺️ コモンズB館：29ヶ国</strong><br>
+                            中南米・アフリカ・アジア・太平洋島嶼国（ガンビア・ジンバブエ・ジャマイカ等）の展示
+                        </div>
+                        <div class="experience-item">
+                            <strong>🌏 コモンズC館：11ヶ国</strong><br>
+                            世界各地の多様な国々による文化展示
+                        </div>
+                        <div class="experience-item">
+                            <strong>🏔️ コモンズD館：25ヶ国</strong><br>
+                            ブータン・パキスタン・ブルキナファソ等の展示で秘境の国々を発見
+                        </div>
+                        <div class="experience-item">
+                            <strong>🏆 万博スタンプラリー制覇</strong><br>
+                            各国スタンプを一気に収集！万博だからこそ体験できる世界一周の醍醐味
+                        </div>
+                    </div>
+                    
+                    <div class="cultural-info">
+                        <h4>🌎 知っておくと楽しめる世界の多様性</h4>
+                        <p>コモンズ館では65の国と地域が共同出展し、個別パビリオンを持たない国々の文化に触れられる貴重な機会。普段なかなか接することのないアフリカ、中南米、太平洋島嶼国の伝統文化、工芸品、食文化を一度に体験でき、地球の文化多様性を実感できる「世界一周旅行」が可能です。</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- イタリアパビリオン -->
+            <div class="pavilion-card">
+                <div class="pavilion-header">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 300'%3E%3Cdefs%3E%3ClinearGradient id='grad9' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%2300b14f'/%3E%3Cstop offset='50%25' stop-color='%23ffffff'/%3E%3Cstop offset='100%25' stop-color='%23ce2b37'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='300' fill='url(%23grad9)'/%3E%3Ccircle cx='200' cy='100' r='50' fill='rgba(139,69,19,0.3)' stroke='rgba(139,69,19,0.8)' stroke-width='3'/%3E%3Cpath d='M200 70 L200 130 M170 100 L230 100' stroke='rgba(139,69,19,0.8)' stroke-width='4'/%3E%3Crect x='350' y='50' width='100' height='100' fill='rgba(255,255,255,0.8)' stroke='rgba(139,69,19,0.6)' stroke-width='2' rx='10'/%3E%3Cpath d='M380 80 Q400 70 420 80 Q400 90 380 80' fill='rgba(139,69,19,0.4)'/%3E%3Ctext x='400' y='200' text-anchor='middle' fill='%2300b14f' font-size='28' font-weight='bold'%3Eイタリアパビリオン%3C/text%3E%3Ctext x='400' y='230' text-anchor='middle' fill='%23ce2b37' font-size='16' font-weight='bold'%3Eルネサンス×本物の芸術%3C/text%3E%3C/svg%3E" alt="イタリアパビリオン" class="pavilion-image">
+                    <div class="pavilion-overlay"></div>
+                    <div class="zone-badge saving">セービング</div>
+                    <div class="pavilion-title">
+                        <h3>🇮🇹 イタリアパビリオン（フィナーレ）</h3>
+                        <div class="pavilion-subtitle">アートはいのちを再生する</div>
+                    </div>
+                </div>
+                <div class="pavilion-content">
+                    <div class="pavilion-meta">
+                        <div class="meta-item">
+                            <span class="icon">🎫</span>
+                            <span class="label">予約：</span>
+                            <span class="value">事前予約必須</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="icon">⏱️</span>
+                            <span class="label">所要時間：</span>
+                            <span class="value">15分（芸術鑑賞特化）</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="icon">👥</span>
+                            <span class="label">混雑度：</span>
+                            <span class="value">最高</span>
+                        </div>
+                    </div>
+                    
+                    <div class="experience-grid">
+                        <div class="experience-item">
+                            <strong>🎨 カラヴァッジョ「キリストの埋葬」</strong><br>
+                            バチカン美術館蔵・1602年制作バロック美術傑作の日本初公開（ガラスケースなし）
+                        </div>
+                        <div class="experience-item">
+                            <strong>⚱️ 古代ローマ「ファルネーゼのアトラス」</strong><br>
+                            紀元150年頃・高さ2.1m大理石彫刻、41～42の星座が刻まれた天球儀を支える巨神アトラス
+                        </div>
+                        <div class="experience-item">
+                            <strong>✏️ レオナルド・ダ・ヴィンチ直筆デッサン</strong><br>
+                            ルネサンス巨匠の直筆スケッチ（撮影OK）という滅多にない貴重体験
+                        </div>
+                        <div class="experience-item">
+                            <strong>🎭 毎日17:30オペラ・音楽ライブ</strong><br>
+                            日替わり30分間のライブパフォーマンスでイタリア文化の粋を堪能
+                        </div>
+                        <div class="experience-item">
+                            <strong>🌌 アトラス像×宇宙開発映像コラボ</strong><br>
+                            古代ローマ神話と現代宇宙技術の見事な融合演出
+                        </div>
+                    </div>
+                    
+                    <div class="cultural-info">
+                        <h4>🏛️ 知っておくと楽しめるイタリア・ルネサンス</h4>
+                        <p>ルネサンス（14-16世紀）は「再生・復活」を意味し古典古代文化を復興。メディチ家等のパトロンがレオナルド・ミケランジェロ・ラファエロを支援。カラヴァッジョは光と影の劇的対比でバロック美術を開拓。フィレンツェは芸術都市の象徴で、イタリアは古代ローマ遺跡も多く彫刻家・建築家らの学習の場となりました。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="highlight-section">
+            <div class="highlight-grid">
+                <div class="highlight-box">
+                    <h3>📸 撮影スポット＆インスタ映えポイント</h3>
+                    <p><strong>🪞 NULL2:</strong>無限反射空間での幻想的な写真</p>
+                    <p><strong>🏛️ イタリア館:</strong>本物の名画作品（撮影OK）</p>
+                    <p><strong>👜 フランス館:</strong>85個のルイ・ヴィトントランク</p>
+                    <p><strong>🔄 ドイツ館:</strong>7つのサークル建築を大屋根リングから俯瞰</p>
+                    <p><strong>🇹🇭 タイ館:</strong>45度角度の錯視寺院建築</p>
+                    <p><strong>🌙 中国館:</strong>月の砂展示との記念撮影</p>
+                </div>
+                
+                <div class="highlight-box">
+                    <h3>🍽️ グルメ巡りコース</h3>
+                    <p><strong>🇩🇪 昼食:</strong>ドイツ館「Oishii! Germany」本格ドイツ料理</p>
+                    <p><strong>🇫🇷 カフェ:</strong>フランス館ブーランジェリーで本場クロワッサン</p>
+                    <p><strong>🇹🇭 軽食:</strong>タイ館で本格トムヤムクン</p>
+                    <p><strong>🇮🇹 デザート:</strong>イタリア館「イータリー」リコッタチーズスイーツ</p>
+                    <p><strong>🇺🇸 体験:</strong>アメリカ館で宇宙テーマグルメ</p>
+                </div>
+                
+                <div class="highlight-box">
+                    <h3>🎁 特別体験＆お土産</h3>
+                    <p><strong>🔬 パソナ館:</strong>世界初iPS心臓動態展示見学証明書</p>
+                    <p><strong>🇹🇭 タイ館:</strong>無料タイマッサージ・匂い袋作り体験</p>
+                    <p><strong>🇩🇪 ドイツ館:</strong>サーキュラーマスコットグッズ</p>
+                    <p><strong>🇫🇷 フランス館:</strong>LVMHブランド限定アイテム</p>
+                    <p><strong>🌍 コモンズ館:</strong>世界各国スタンプコンプリート</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="tips">
+            <h3>💡 完全攻略のための極意</h3>
+            <div class="tip-grid">
+                <div class="tip-item">
+                    <strong>事前予約戦略：</strong>イタリア館は必須、パソナ館・NULL2も強く推奨
+                </div>
+                <div class="tip-item">
+                    <strong>当日予約活用：</strong>入場10分後から利用可能（1枠のみ）
+                </div>
+                <div class="tip-item">
+                    <strong>混雑回避テク：</strong>16:30以降は比較的空いている黄金時間帯
+                </div>
+                <div class="tip-item">
+                    <strong>公式アプリ必携：</strong>「EXPO 2025 Visitors」でリアルタイム待ち時間確認
+                </div>
+                <div class="tip-item">
+                    <strong>スタンプラリー：</strong>コモンズ館で効率よく各国スタンプ収集
+                </div>
+                <div class="tip-item">
+                    <strong>必携アイテム：</strong>スマホ・モバイルバッテリー・歩きやすい靴・水分補給
+                </div>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <div class="main-message">🌟 9つのパビリオンで世界一周の旅を満喫してください！</div>
+            <p>最新情報・待ち時間は公式アプリ「EXPO 2025 Visitors」で確認</p>
+            <p><strong>公式サイト:</strong> expo2025.or.jp | <strong>デジタルマップ:</strong> expovisitors.expo2025.or.jp/map</p>
+            <p style="margin-top: 20px; font-size: 1rem; opacity: 0.9;">このガイドがあなたの万博体験を最高のものにしますように ✨</p>
+        </footer>
+    </div>
+</body>
+</html>
